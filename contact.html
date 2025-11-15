@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Namma Kudla</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">Namma Kudla</a>
+    <nav class="nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="guide.html">Guides</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="btn small">Contact</a>
+    </nav>
+    <button id="navToggle" class="nav-toggle">☰</button>
+  </div>
+</header>
+
+<main class="container contact-page">
+  <section class="section-heading">
+    <h1>Contact Us</h1>
+  </section>
+
+  <section class="contact-grid">
+    <form id="contactForm" class="contact-form">
+      <input type="text" id="contactName" placeholder="Your name" required>
+      <input type="email" id="contactEmail" placeholder="Email" required>
+      <textarea id="contactMessage" rows="5" placeholder="Message" required></textarea>
+      <button class="btn" type="submit">Send</button>
+      <p id="contactStatus" class="muted"></p>
+    </form>
+
+    <aside class="contact-info">
+      <h3>Reach Out</h3>
+      <p>Email: <strong>aishwarya@example.com</strong></p>
+      <div class="map-frame small">
+        <iframe src="https://www.google.com/maps?q=Mangalore&output=embed"></iframe>
+      </div>
+    </aside>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><h3>Namma Kudla</h3><p>By <strong>Aishwarya Achar</strong></p></div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
